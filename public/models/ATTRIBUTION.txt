@@ -1,0 +1,31 @@
+人體探索實驗室 • 模型來源與授權
+
+BodyParts3D 人體外形、器官及相連構造
+BodyParts3D, © The Database Center for Life Science (DBCLS).
+原始資料：https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+DOI：https://doi.org/10.18908/lsdba.nbdc00837-000
+
+anatomy-skin.glb、anatomy-organs.glb 原樣轉載自
+https://github.com/yamz8/human-body-simulator/tree/main/public/models
+該版本依 CC Attribution-ShareAlike 2.1 Japan 散布。
+授權條文：https://creativecommons.org/licenses/by-sa/2.1/jp/legalcode
+
+anatomy-additions.glb 使用 BodyParts3D 的 STL 鏡像。本專案將
+STL 網格簡化、轉軸並轉換為 GLB，使補充器官與人體模型對齊。
+鏡像：https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+補充網格依鏡像附帶的 CC Attribution-ShareAlike 2.1 Japan 散布。
+DBCLS 現行下載授權：https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+
+overview-skeleton.glb • Open3Dmodel／AnatomyTOOL
+原始來源：https://anatomytool.org/open3dmodel-create
+GLB 轉換來源：https://github.com/yamz8/human-body-simulator/tree/main/public/models
+授權條文：https://creativecommons.org/licenses/by-sa/4.0/legalcode
+瀏覽器執行期間選取軀幹及下肢骨骼，鏡射右側成對網格、對齊並調整顏色和透明度。
+骨骼原檔與取用本模型產生的衍生網格適用 CC BY-SA 4.0。
+
+模型畫面包含本專案自製的示意路徑及實驗室設備。各器官文字以
+OpenStax Anatomy and Physiology 2e 為參考，各小測驗內有章節連結。
+教材：https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction
+
+Space Grotesk 由 Florian Karsten 設計，依 SIL Open Font License 1.1 散布，
+條文見 fonts/OFL.txt。Three.js、Draco、Tone.js 的套件授權隨套件散布。

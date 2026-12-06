@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "人體探索實驗室 | Anatomy Lab",
+  "short_name": "Anatomy Lab",
+  "description": "探索 3D 人體、器官位置與生理運作。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0b13",
+  "theme_color": "#0c0b13",
+  "icons": [
+    { "src": "icons/anatomy-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/anatomy-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/anatomy-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

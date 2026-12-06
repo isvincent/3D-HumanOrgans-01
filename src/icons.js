@@ -1,0 +1,38 @@
+const paths = {
+  pulse: '<path d="M2 12h5l3-7 4 14 3-7h5"/>',
+  body: '<circle cx="12" cy="4" r="2"/><path d="M5 9l7-1 7 1M12 8v6m0 0-4 7m4-7 4 7"/>',
+  heart: '<path d="M20.8 8.8c0 4-4.6 7.4-8.8 10.2-4.2-2.8-8.8-6.2-8.8-10.2a4.5 4.5 0 0 1 8.8-1.2 4.5 4.5 0 0 1 8.8 1.2Z"/><path d="M6.4 11.8h3l1.4-2.2 1.8 4.4 1.2-2.2h3.8"/>',
+  lungs: '<path d="M11 3v7L8 13m5-10v7l3 3M9 8c-2-3-6 2-6 8 0 3 2 4 5 2 1-.7 2-2.3 2-4V9m5-1c2-3 6 2 6 8 0 3-2 4-5 2-1-.7-2-2.3-2-4V9"/>',
+  stomach: '<path d="M9 3v5c0 2 1 3 2 3s2-2 4.5-2c3 0 4.5 2 4.5 5.2 0 3.3-3.6 5.8-6.7 5.8H8c-2 0-3 1-3 2m1-19v5c0 5 4 5.2 4 7 0 1.2-1.3 2-3 2H6c-3 0-4 2.2-4 5"/>',
+  brain: '<path d="M12 5a3 3 0 0 0-5.4-1.6 3.5 3.5 0 0 0-3.3 4.7 4 4 0 0 0 0 6.8A3.4 3.4 0 0 0 7 19.4a2.8 2.8 0 0 0 5-1.6V5Zm0 0a3 3 0 0 1 5.4-1.6 3.5 3.5 0 0 1 3.3 4.7 4 4 0 0 1 0 6.8 3.4 3.4 0 0 1-3.7 4.5 2.8 2.8 0 0 1-5-1.6"/><path d="M7 8a3 3 0 0 1 2 3m8-3a3 3 0 0 0-2 3m-8 4 2-1m8 1-2-1"/>',
+  kidney: '<path d="M8.5 5C4 3 2.5 8 3 12.5s4.5 6 6 3.5c1-1.5-1-2.5-1-4s2-2.5 2-4S9.5 5.5 8.5 5Zm7 0c4.5-2 6 3 5.5 7.5s-4.5 6-6 3.5c-1-1.5 1-2.5 1-4s-2-2.5-2-4 .5-2.5 1.5-3Z"/><path d="M9 12c2 1 2 4 2 8m4-8c-2 1-2 4-2 8"/>',
+  shield: '<path d="M12 22s8-3.9 8-10V5l-8-3-8 3v7c0 6.1 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/>',
+  arrow: '<path d="M5 12h14m-5-5 5 5-5 5"/>',
+  chevron: '<path d="m9 18 6-6-6-6"/>',
+  chevronDown: '<path d="m6 9 6 6 6-6"/>',
+  help: '<circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 1.6-2.9 2.5-2.9 4m0 3h.01"/>',
+  sound: '<path d="M11 5 6 9H3v6h3l5 4V5Zm4 4a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>',
+  mute: '<path d="M11 5 6 9H3v6h3l5 4V5Zm5 4 5 6m0-6-5 6"/>',
+  cube: '<path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 10 9-5M3 7l9 5v10"/>',
+  layers: '<path d="m12 3 9 5-9 5-9-5 9-5Zm9 9-9 5-9-5m18 4-9 5-9-5"/>',
+  target: '<circle cx="12" cy="12" r="6"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5m-10 0h.01"/>',
+  rotate: '<path d="M3 12a9 9 0 1 1 2 5.7M3 5v7h7"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  minus: '<path d="M5 12h14"/>',
+  expand: '<path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/>',
+  install: '<path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/>',
+  play: '<path d="m8 5 12 7-12 7Z"/>',
+  pause: '<path d="M10 5H7v14h3zm7 0h-3v14h3z"/>',
+  mouse: '<rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/>',
+  touch: '<path d="M9 12V5a2 2 0 0 1 4 0v6l1-1 5 2c1 .5 1.4 1.5 1 2.6L18 21H9l-4-5a2 2 0 0 1 3-2l1 1"/><path d="M4 5a7 7 0 0 1 3-4m10 4a7 7 0 0 0-3-4"/>',
+  drop: '<path d="M12 2c4 5 7 8 7 12a7 7 0 1 1-14 0c0-4 3-7 7-12Z"/>',
+  x: '<path d="m6 6 12 12M6 18 18 6"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  book: '<path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14Z"/>',
+  walk: '<circle cx="13" cy="4" r="2"/><path d="m7 21 3-5 2-6m-2 5 5 2 2 4m-9-8 2-4 3-1 3 4 3 1"/>',
+  guide: '<path d="M4 12v-1a8 8 0 0 1 16 0v4a4 4 0 0 1-4 4h-3"/><rect x="3" y="11" width="4" height="6" rx="1.5"/><rect x="17" y="11" width="4" height="6" rx="1.5"/><path d="M12 19h2"/>',
+};
+
+export function icon(name, size = 20) {
+  return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths[name] + '</svg>';
+}
